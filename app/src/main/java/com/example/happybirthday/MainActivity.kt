@@ -67,6 +67,9 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
 @Composable
 fun BirthdayCardPreview() {
     HappyBirthdayTheme {
-        GreetingText(message = "Happy Birthday Jose!", from = "From Luis")
+        GreetingText(
+            message = "Happy Birthday Jose!",
+            from = "From Luis"
+        )
     }
 }
